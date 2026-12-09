@@ -1,0 +1,36 @@
+{
+  "name": "ai-chat-for-website",
+  "displayName": "AI Chat for Website",
+  "version": "1.0.0",
+  "description": "See your website's chats, leads and visitors, reply to customers, and teach your site's AI assistant new answers from Cursor.",
+  "author": {
+    "name": "DevSmooth Software Inc.",
+    "email": "listings@aichatforwebsite.com"
+  },
+  "publisher": "DevSmooth Software Inc.",
+  "homepage": "https://www.aichatforwebsite.com",
+  "repository": "https://github.com/dssworks/aichatforwebsite-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "ai chat",
+    "website chat",
+    "live chat",
+    "ai chatbot",
+    "leads",
+    "customer support",
+    "human handoff",
+    "visitors",
+    "analytics",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "ai-chat-for-website",
+    "live-chat",
+    "customer-support",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}

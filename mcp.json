@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ai-chat-for-website": {
+      "type": "http",
+      "url": "https://app.aichatforwebsite.com/mcp",
+      "placement": "server"
+    }
+  }
+}
